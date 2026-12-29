@@ -14,7 +14,7 @@ Arabic · English · French
 ## Projects
 - - [dental-clinic](https://djtouasmae.github.io/dental-clinic/): practice project. Gemini acted as a client and gave me a brief for a fictional dental clinic (Ibtisama). I wrote the code with help from an AI assistant (Claude), and reviewed and edited it myself. Front-end only, no backend.
     
---[nabta-store](https://djtouasmae.github.io/nabta-store/): practice project. Arabic RTL natural skincare storefront with category filtering, persistent localStorage cart, native <dialog> checkout, and local order history. Front-end only, no backend.
+- - [nabta-store](https://djtouasmae.github.io/nabta-store/): practice project. Arabic RTL natural skincare storefront with category filtering, persistent localStorage cart, native <dialog> checkout, and local order history. Front-end only, no backend.
 - Coming soon: Kalbonyan Board, Appie, Hadith game
 
 ## Contact
